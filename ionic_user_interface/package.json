@@ -23,7 +23,7 @@
     "@capacitor/status-bar": "^1.0.0",
     "@ionic/vue": "^5.4.0",
     "@ionic/vue-router": "^5.4.0",
-    "@mapbox/mapbox-gl-geocoder": "^4.7.2",
+    "@mapbox/mapbox-gl-geocoder": "^4.7.4",
     "axios": "^0.21.1",
     "browser-image-compression": "^1.0.14",
     "cache-manager": "^3.4.4",
