@@ -24,7 +24,7 @@
     "@ionic/vue": "^5.4.0",
     "@ionic/vue-router": "^5.4.0",
     "@mapbox/mapbox-gl-geocoder": "^4.7.2",
-    "axios": "^0.21.1",
+    "axios": "^0.36.0",
     "browser-image-compression": "^1.0.14",
     "cache-manager": "^3.4.4",
     "core-js": "^3.6.5",
